@@ -1,0 +1,20 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>دليل الموقع</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>دليل موقع Eman Sabry</h1>
+<h2>أولاً: التشغيل (مرة واحدة، لمن يجهز الموقع)</h2>
+<ol>
+<li>اعمل حساب على supabase.com ثم New project.</li>
+<li>افتح SQL Editor، الصق محتوى ملف setup.sql واضغط Run.</li>
+<li>من Authentication ثم Users أضف إيميل وكلمة سر لإيمان، وانسخ الـ UID.</li>
+<li>في SQL Editor نفّذ: <code dir="ltr">insert into admins values ('UID');</code> مع وضع الـ UID مكان الكلمة.</li>
+<li>من إعدادات Authentication أوقف Allow new users to sign up.</li>
+<li>في config.js اكتب إيميل إيمان في ADMIN_EMAIL، وضع رابط المشروع والمفتاح العام (anon / publishable). لا تستخدم مفتاح service_role.</li>
+<li>ارفع المجلد كله على app.netlify.com/drop من حساب مجاني.</li>
+</ol>
+<h2>ثانياً: إضافة منتج (إيمان)</h2>
+<ol><li>افتحي رابط الموقع واضغطي «إضافات» فوق.</li><li>أول مرة فقط اكتبي كلمة السر، وبعدها يفتكرك التليفون. لا تضغطي «خروج».</li><li>اختاري الصورة، واكتبي الاسم والقسم والوصف والسعر.</li><li>اضغطي «إضافة / حفظ المنتج».</li></ol>
+<p>للتعديل أو الحذف استخدمي الزرين تحت المنتج.</p>
+<h2>ثالثاً: الطلبات</h2>
+<ol><li>العميل يضيف للسلة ويحوّل على 01060103966.</li><li>يكتب بياناته ويرفع صورة التحويل ويرسل الطلب، ثم يضغط زر الواتساب.</li><li>راجعي وصول المبلغ في محفظتك، ثم اضغطي «تم تأكيد الدفع» وبعد الشحن «تم الشحن».</li></ol>
+<p class="note">لا تعتمدي على صورة التحويل أو رسالة الواتساب وحدها، فقد تكون مزورة.</p>
+</main></body></html>
